@@ -1,5 +1,3 @@
-Mirlo - Desarrollando una cliente twitter p/ Android básico
------------------------------------------------------------
 Preliminares
 ------------
 
