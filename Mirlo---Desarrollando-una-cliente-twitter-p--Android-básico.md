@@ -1,0 +1,36 @@
+Mirlo - Desarrollando una cliente twitter p/ Android básico
+-----------------------------------------------------------
+Preliminares
+------------
+
+Esta aplicación para móviles Android es parte del laboratorio de Seminario 2 - AUS - IPS. El objetivo es poder desarrollar desde cero una aplicación empleando los conocimientos adquiridos del API de Android (Desarrollo Android).
+
+Cuenta en Twitter a emplear, idea a desarrollar.
+
+Ejercicio
+---------
+
+Primera parte
+-------------
+
+* Importar el proyecto Mirlo, previamente habiendo creado un proyecto android vacío en ADT.
+* Ejecutar el ejemplo de consola: TestTwitter4jLib.java; contiene la clase estática TwitterTest. La HomeActivity debe estar prácticamente vacía, y se plantea mostrar el home timeline del usuario en la view.
+
+nota: atención a las propiedades de *TestTwitter4jLib.java*: en Properties > Run/Debug settings > New ,  se debe seleccionar la solapa y elegir JRE un entorno de ejecución de JVM standard
+
+* utlizar el método *TwitterTest.buildHomeTimelineOutput()* para mostra en el TextView (que es hijo de un ScrollView) el resultado de obtener el timeline desde el servicio de Twitter. Emplear una implementación de AsyncTask para obtener los datos en background, y setear el texto en TextView en el thread principal.
+
+
+pregunta: si se ejecuta la AsyncTask desde el método onCreate(), desde que otro método del ciclo de vida de un activity se puede emplear?
+
+
+Segunda parte
+-------------
+
+* Convertir  los datos de un tweet a una representación mas completa y agradable, usando tal vez una  ListView, para cada item consistiendo de una imagen miniatura y el texto del tweet.
+
+* Utilizando un Adapter, cómo harían para descargar la imagen y setear el thumbnail?
+* cómo detectar distintas elementos como links? contenido multimedia? referencias a usuarios? etc
+* cómo diseñarían la vista de detalle de cada item de la lista? que información adicional tiene cada tweet?
+* cómo harían para traer los datos de los tweet  anteriores (sólo estamos mostrando los últimos 20) ?
+
