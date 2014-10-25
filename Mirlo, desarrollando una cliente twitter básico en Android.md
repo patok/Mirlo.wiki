@@ -5,6 +5,14 @@ Esta aplicación para móviles Android es parte del laboratorio de Seminario 2 -
 
 Cuenta en Twitter a emplear, idea a desarrollar.
 
+Librerías externas
+------------------
+* Twitter4j [twitter4j.org](http://twitter4j.org/)
+
+Documentación
+-------------
+* [Twitter API docs](https://dev.twitter.com/overview/documentation)
+
 Ejercicio
 ---------
 
