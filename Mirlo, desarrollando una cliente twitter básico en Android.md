@@ -40,3 +40,8 @@ Segunda parte
 * cómo diseñarían la vista de detalle de cada item de la lista? que información adicional tiene cada tweet?
 * cómo harían para traer los datos de los tweet  anteriores (sólo estamos mostrando los últimos 20) ?
 
+Tercera Parte
+-------------
+
+* Usar SharedPreferences para almacenar los tokens de authentication (ya que aún no tenemos implementada el workflow de autenticación de la app - [release Preferences](https://github.com/patok/Mirlo/releases/tag/0.7.0))
+* Emplear una bbdd SQLite de nombre tweets.db, diseñar le esquema de acuerdo a los datos que se necesitan para mostrar los tweets ([release DBHelper](https://github.com/patok/Mirlo/releases/tag/0.8.0))
