@@ -20,6 +20,7 @@ Características presentes en una app a evaluar
 * almacenamiento de datos: uso de preferencias de usuario, base de datos
 * consumo de servicios (web vía HTTP, REST, SOAP, XRPC)
 * experiencia de usuario al usar la aplicación: look & feel, comodidad de uso, intuitividad de uso, sensación de respuesta
+* empleo de librerías de terceros
 
 Registro de trabajos 
 --------------------
