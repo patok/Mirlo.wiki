@@ -10,8 +10,8 @@ A la hora de desarrollar un proyecto Android qué tipo de desarrollo es aceptabl
 * es permitido utilizar librerías de terceros
 * NO es aceptable una app construida con herramientas o frameworks multiplataformas (ej. Xamarin, PhoneBase, LibGDK), herramientas que generen código nativo Android, apps web HTML5/JS corriendo en el navegador. El código de la app debe ser código Java Android desarrollado por el/los autores utilizando el SDK de Android.
 
-Sugerencias para nutrir ideas
------------------------------
+Sugerencias para nutrirse de ideas
+----------------------------------
 * artículos en blogs que respondan a la temática "análisis de apps", "mejores apps para Android", etc (ej. [Engadget - mejores alternativas android](http://www.engadget.com/2014/02/13/best-google-alternative-android-apps/), [Bitelia - 15 apps Android imprescindibles](http://bitelia.com/2012/07/15-aplicaciones-android) )
 * curiosear en la tienda de apps oficial de Android: [Google Play](https://play.google.com/store/apps)
 
