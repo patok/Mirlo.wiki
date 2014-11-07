@@ -45,3 +45,8 @@ Tercera Parte
 
 * Usar SharedPreferences para almacenar los tokens de authentication (ya que aún no tenemos implementada el workflow de autenticación de la app - [release Preferences](https://github.com/patok/Mirlo/releases/tag/0.7.0))
 * Emplear una bbdd SQLite de nombre tweets.db, diseñar le esquema de acuerdo a los datos que se necesitan para mostrar los tweets ([release DBHelper](https://github.com/patok/Mirlo/releases/tag/0.8.0))
+* Leer y escribir tweets en la bbdd ([release Read & Write DB](https://github.com/patok/Mirlo/releases/tag/0.9.0))
+
+Cuarta Parte
+-------------
+* Usar el menú de opciones para vincular HomeActivity con PrefsActivity ([release Prefs Menu](https://github.com/patok/Mirlo/releases/tag/0.10.0)).
