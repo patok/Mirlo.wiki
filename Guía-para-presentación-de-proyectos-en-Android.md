@@ -15,9 +15,9 @@ Sugerencias para nutrirse de ideas
 * artículos en blogs que respondan a la temática "análisis de apps", "mejores apps para Android", etc (ej. [Engadget - mejores alternativas android](http://www.engadget.com/2014/02/13/best-google-alternative-android-apps/), [Bitelia - 15 apps Android imprescindibles](http://bitelia.com/2012/07/15-aplicaciones-android) )
 * curiosear en la tienda de apps oficial de Android: [Google Play](https://play.google.com/store/apps)
 
-Características posibles a tener en cuenta
-------------------------------------------
-Esta es una referencia rápida a la hora de evaluar que características y consideraciones incluir en tu desarrollo. No es necesario que posea *todas* estas características, pero cuanto mas cumpla o las utilice mejor será.
+Características posibles/deseadas
+---------------------------------
+Esta es una referencia rápida a la hora de evaluar características y consideraciones a tener en cuenta para tu desarrollo. No es requisito que una aplicación cumplan *todas* estas características, eso dependerá del tipo y el alcance propuesto, no obstante cuanto mas emplee mejor.
 
 * empleo adecuado de hilos de ejecución o AsyncTask para evitar bloqueo de la UI en caso de tareas de larga duración
 * almacenamiento de datos: preferencias de usuario, base de datos
@@ -30,6 +30,8 @@ Esta es una referencia rápida a la hora de evaluar que características y consi
 * experiencia de usuario de la app: look & feel, comodidad de uso, intuitividad de uso, sensación de respuesta adecuada
 * y en la medida de lo posible seguir los [lineamientos de experiencia de usuario en la guía de diseño de apps](http://developer.android.com/design/index.html).
 * empleo de librerías de terceros
+
+nota: esta lista no es para nada exhaustiva, con el tiempo se irá ampliando y mejorando
 
 Registro de trabajos 
 --------------------
