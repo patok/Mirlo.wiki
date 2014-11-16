@@ -53,9 +53,10 @@ Cuarta Parte
 
 Quinta Parte
 ------------
-* Refactorizar HomeActivity, mover objetos comunes a una clase Application.
-* Incorporar el uso de un Service para actualizar los tweets en la bbdd desde twitter.com, periódicamente. Brindar la posibilidad de arrancar/parar el servicio desde un menú.
+* Refactorizar HomeActivity, mover objetos comunes a una clase Application ([release New App](https://github.com/patok/Mirlo/releases/tag/0.11.0)).
+* Incorporar el uso de un Service para actualizar los tweets en la bbdd desde twitter.com, periódicamente. Brindar la posibilidad de arrancar/parar el servicio desde un menú ([release Service](https://github.com/patok/Mirlo/releases/tag/0.12.0)).
 
 nota: qué pasa cuando arrancamos un servicio que está previamente en ejecución? de qué manera se puede prevenir este comportamiento no deseado?
-nota2: actualmente los tweets se están mostrando con el mismo orden natural que en la bbdd, o sea por _id en orden ascendente, cómo deberíamos modificar la query para hacerlo por fecha de manera descendente de forma de mostrar los mas recientes arriba?
+nota 2: actualmente los tweets se están mostrando con el mismo orden natural que en la bbdd, o sea por _id en orden ascendente, cómo deberíamos modificar la query para hacerlo por fecha de manera descendente de forma de mostrar los mas recientes arriba?
+nota 3: de qué manera puede "refrescar" los tweets en la ListView de la HomeActivity cuando efectivamente hay nuevos tweets en la bbdd?
 
