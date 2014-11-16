@@ -50,3 +50,12 @@ Tercera Parte
 Cuarta Parte
 -------------
 * Usar el menú de opciones para vincular HomeActivity con PrefsActivity ([release Prefs Menu](https://github.com/patok/Mirlo/releases/tag/0.10.0)).
+
+Quinta Parte
+------------
+* Refactorizar HomeActivity, mover objetos comunes a una clase Application.
+* Incorporar el uso de un Service para actualizar los tweets en la bbdd desde twitter.com, periódicamente. Brindar la posibilidad de arrancar/parar el servicio desde un menú.
+
+nota: qué pasa cuando arrancamos un servicio que está previamente en ejecución? de qué manera se puede prevenir este comportamiento no deseado?
+nota2: actualmente los tweets se están mostrando con el mismo orden natural que en la bbdd, o sea por _id en orden ascendente, cómo deberíamos modificar la query para hacerlo por fecha de manera descendente de forma de mostrar los mas recientes arriba?
+
