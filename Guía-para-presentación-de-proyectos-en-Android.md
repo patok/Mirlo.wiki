@@ -1,6 +1,6 @@
 Esta es una guía para informar acerca de los criterios empleados en la evaluación, y también dar ideas sobre apps para Android.
 
-![](http://png-5.findicons.com/files/icons/766/base_software/128/warning.png)Entrega del trabajo final: contemplá la entrega al docente con anticipación a la mesa de exámen. Cuánto antes mejor, ya que el docente puede revisarlo con tiempo y proveer feedback anticipado. Realizar correcciones, mejoras o una simple modificación requiere tiempo y no es posible hacerlo en la mesa de exámen
+![](http://png-5.findicons.com/files/icons/766/base_software/128/warning.png)Entrega del trabajo final: contemplá la entrega al docente **con anticipación a la mesa de exámen**. Es aconsejable que el docente vea funcionando tu app antes de tenerla terminada, de esta manera vas a tener su feedback y evitar sorpresas de último momento, cualquier cambio o mejora al trabajo, tendrá menor impacto y redunda en mejor uso de tu tiempo.
 
 Criterios de aceptación
 -----------------------
@@ -49,4 +49,5 @@ Algunas de las cuestiones a tener en cuenta la hora de arrancar con el desarroll
 
 * Licencia del código: si bien no es necesario distribuir el código fuente de tu app será necesario que el docente disponga del mismo para evaluarlo. Recomendamos el uso de alguna licencia del estilo Creative Commons, de código abierto para todo el trabajo. Puede ser de ayuda a la hora de elegir una licencia esta página: [Choose a license](http://choosealicense.com/). Siempre es conveniente tener en cuenta las licencias de software o recursos de terceros (imágenes, etc) para no incurrir en una violación de esas licencias.
 
-* **Entrega del trabajo final**: contemplá la entrega al docente con anticipación a la mesa de exámen. Cuánto antes mejor, ya que el docente puede revisarlo con tiempo y proveer feedback anticipado. Realizar correcciones, mejoras o una simple modificación requiere tiempo y no es posible hacerlo en la mesa de exámen. Incluso es aconsejable que el docente vea funcionando tu app antes de tenerla terminada, de esta manera vas a tener su feedback y cualquier cambio o mejora al trabajo, te impactará en menor medida.
+* **Entrega del trabajo final**: 
+contemplá la entrega al docente **con anticipación a la mesa de exámen**. Es aconsejable que el docente vea funcionando tu app antes de tenerla terminada, de esta manera vas a tener su feedback y evitar sorpresas de último momento, cualquier cambio o mejora al trabajo, tendrá menor impacto y redunda en mejor uso de tu tiempo.
