@@ -4,6 +4,7 @@ Preliminares
 ------------
 
 Esta aplicación para móviles Android es parte del laboratorio de Seminario 2 - AUS - IPS. El objetivo es poder desarrollar desde cero una aplicación empleando los conocimientos adquiridos del [API de Android](http://developer.android.com/develop/index.html).
+
 Ejemplos de código y diapositivas se encuentran en el [repositorio de Seminario 2: Apps móviles con Android](https://github.com/patok/apps-moviles-con-android/wiki).
 
 Cuenta en Twitter a emplear, idea a desarrollar.
