@@ -24,6 +24,7 @@ Primera parte
 -------------
 
 * Importar el proyecto Mirlo ([release Base](https://github.com/patok/Mirlo/releases/tag/0.1.0)).
+nota: al importar el proyecto es probable que salten errores relacionados con compatibilidad de versiones, es recomendable es ese caso seguir la guía detallada sobre configuración de esas librerías (https://developer.android.com/intl/es/tools/support-library/setup.html)
 * Ejecutar el ejemplo de consola: TestTwitter4jLib.java; es una programa que sirve de ejemplo de empleo de la librería Twitter4J que imprime algunos datos obtenidos de Twitter en consola (nada que ver con el proyecto Android), contiene la clase estática TwitterTest. La HomeActivity debe estar prácticamente vacía, y se plantea mostrar el home timeline del usuario en la view.
 
 nota para usuarios Eclipse:  atención a las propiedades de *TestTwitter4jLib.java*: en Properties > Run/Debug settings > New ,  se debe seleccionar la solapa y elegir JRE un entorno de ejecución de JVM standard
