@@ -23,13 +23,12 @@ Ejercicio
 Primera parte
 -------------
 
-* Importar el proyecto Mirlo, previamente habiendo creado un proyecto android vacío en ADT ([release Base](https://github.com/patok/Mirlo/releases/tag/0.1.0)).
-* Ejecutar el ejemplo de consola: TestTwitter4jLib.java; contiene la clase estática TwitterTest. La HomeActivity debe estar prácticamente vacía, y se plantea mostrar el home timeline del usuario en la view.
+* Importar el proyecto Mirlo ([release Base](https://github.com/patok/Mirlo/releases/tag/0.1.0)).
+* Ejecutar el ejemplo de consola: TestTwitter4jLib.java; es una programa que sirve de ejemplo de empleo de la librería Twitter4J que imprime algunos datos obtenidos de Twitter en consola (nada que ver con el proyecto Android), contiene la clase estática TwitterTest. La HomeActivity debe estar prácticamente vacía, y se plantea mostrar el home timeline del usuario en la view.
 
-nota: atención a las propiedades de *TestTwitter4jLib.java*: en Properties > Run/Debug settings > New ,  se debe seleccionar la solapa y elegir JRE un entorno de ejecución de JVM standard
+nota para usuarios Eclipse:  atención a las propiedades de *TestTwitter4jLib.java*: en Properties > Run/Debug settings > New ,  se debe seleccionar la solapa y elegir JRE un entorno de ejecución de JVM standard
 
-* utlizar el método *TwitterTest.buildHomeTimelineOutput()* para mostra en el TextView (que es hijo de un ScrollView) el resultado de obtener el timeline desde el servicio de Twitter. Emplear una implementación de AsyncTask para obtener los datos en background, y setear el texto en TextView en el thread principal ([release AsyncTask](https://github.com/patok/Mirlo/releases/tag/0.2.0)).
-
+* utilizar el método *TwitterTest.buildHomeTimelineOutput()* para mostra en el TextView (que es hijo de un ScrollView) el resultado de obtener el timeline desde el servicio de Twitter. Emplear una implementación de AsyncTask para obtener los datos en background, y setear el texto en TextView en el thread principal ([release AsyncTask](https://github.com/patok/Mirlo/releases/tag/0.2.0)).
 
 pregunta: si se ejecuta la AsyncTask desde el método onCreate(), desde que otro método del ciclo de vida de un activity se puede emplear?
 
