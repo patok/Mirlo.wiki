@@ -1,5 +1,9 @@
 # Mirlo, desarrollando un cliente twitter básico en Android
 
+Últimas Novedades
+-----------------
+Recientemente (23-Oct-2016) se migró el codebase de Mirlo para ser empleado en Android Studio, debido a que Google discontinuó el soporte a Eclipse ADT en favor del Android Studio - IDE oficial para desarrollar en la plataforma. 
+
 Preliminares
 ------------
 
